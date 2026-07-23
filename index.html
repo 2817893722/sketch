@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="鍦ㄦ祻瑙堝櫒鏈湴淇 Sketch 涓秴杩?Figma 闄愬埗鐨勫浘鐗囷紝鍐嶄氦缁?Figma 鍘熺敓瀵煎叆鍣ㄨ浆鎹€?>
+  <link rel="icon" href="data:,">
+  <title>SketchShift 鍘熺敓淇濈湡淇鍣?/title>
+  <link rel="stylesheet" href="./globals.css">
+  <style>[hidden]{display:none!important}</style>
+</head>
+<body>
+  <div class="orb one"></div><div class="orb two"></div>
+  <header class="shell header">
+    <div class="brand"><span class="logo">S</span><span>SketchShift</span></div>
+    <span class="local"><i></i>鏂囦欢浠呭湪鏈満澶勭悊</span>
+  </header>
+  <main>
+    <section class="hero shell">
+      <span class="badge">NATIVE FIDELITY MODE</span>
+      <h1>涓嶉噸鐢昏璁★紝<em>鍙慨澶嶅鍏ラ殰纰嶃€?/em></h1>
+      <p>鐢熸垚涓€浠?Figma 鍙師鐢熷鍏ョ殑鍏煎鐗?Sketch銆傝挋鐗堛€佹枃瀛椼€丼ymbol銆佺煝閲忓拰鏁堟灉浠嶇敱 Figma 瀹樻柟瀵煎叆鍣ㄥ鐞嗭紱瓒呭ぇ鍥剧墖鍦ㄦ湰鍦版棤鎹熷垎鍧楋紝閬垮厤鈥滃浘鐗囪繃澶р€濆悗鍗℃銆?/p>
+    </section>
+
+    <section class="workspace shell">
+      <div class="title-row">
+        <div><span>FIGMA COMPATIBILITY REPAIR</span><h2>鐢熸垚鍘熺敓瀵煎叆鍏煎鏂囦欢</h2></div>
+        <p>涓嶄細涓婁紶鏂囦欢锛屼篃涓嶄細浣跨敤涔嬪墠閭ｄ釜杩戜技閲嶅缓鍥惧眰鐨勬彃浠躲€?/p>
+      </div>
+      <label id="drop-zone" class="drop" tabindex="0">
+        <input id="file-input" type="file" accept=".sketch" hidden>
+        <span class="file-icon">鈼?/span>
+        <strong>鎶?.sketch 鏂囦欢鎷栧埌杩欓噷</strong>
+        <small>鎴栫偣鍑婚€夋嫨鏂囦欢銆傛敮鎸佸ぇ鍨?Sketch ZIP/JSON 鏂囨。銆?/small>
+        <span class="choose">閫夋嫨 Sketch 鏂囦欢</span>
+      </label>
+      <div id="job" class="job" hidden>
+        <div class="job-head"><div><strong id="file-name"></strong><small id="file-meta"></small></div><button id="reset" type="button">閲嶆柊閫夋嫨</button></div>
+        <div id="summary" class="summary"></div>
+        <button id="start" class="start" type="button">鐢熸垚 Figma 鍏煎鐗?Sketch <span>鈫?/span></button>
+      </div>
+      <div id="processing" class="processing" hidden>
+        <div><span id="progress-label">姝ｅ湪璇诲彇鈥?/span><b id="progress-value">0%</b></div>
+        <div class="track"><i id="progress-bar"></i></div>
+      </div>
+      <div id="error" class="error" hidden></div>
+      <div id="done" class="done" hidden>
+        <div class="check">鉁?/div><div><strong>鍏煎鏂囦欢宸茬敓鎴愬苟閫氳繃鏈湴缁撴瀯妫€鏌?/strong><p id="done-text"></p></div>
+        <button id="download" type="button">閲嶆柊涓嬭浇</button>
+      </div>
+    </section>
+
+    <section class="explain shell">
+      <article><b>01</b><h3>鍘熷鍥惧眰涓嶉噸鍐?/h3><p>淇濈暀 Sketch 椤点€佺敾鏉裤€佺煝閲忋€佹枃瀛椼€佽挋鐗堝拰缁勪欢鏁版嵁锛岃 Figma 鑷繁杞崲銆?/p></article>
+      <article><b>02</b><h3>鍥剧墖涓嶆ā绯?/h3><p>闇€瑕佸ぇ灏哄鏄剧ず鐨勫浘鐗囨寜鍘熷儚绱犲垏鐗囷紱缂╁皬浣跨敤鐨勭礌鏉愪繚鐣欒冻澶熷儚绱犲瘑搴︺€?/p></article>
+      <article><b>03</b><h3>瀵煎叆鏂瑰紡</h3><p>涓嬭浇鍚庡湪 Figma 鏂囦欢椤甸€夋嫨 Import锛屼笂浼犳枃浠跺悕甯︹€?Figma鍏煎鐗堚€濈殑 Sketch銆?/p></article>
+    </section>
+
+    <section class="notice shell">
+      <strong>涓轰粈涔堣緭鍑轰粛鏄?.sketch锛?/strong>
+      <p>缃戦〉鍜?Figma 鎻掍欢娌℃湁鍏紑鑳藉姏鐩存帴鐢熸垚涓撴湁鐨?.fig 鏂囦欢銆傚吋瀹圭増 Sketch 涓嶆槸鍘熸枃浠跺師鏍疯繑鍥烇細瀹冨凡绉婚櫎浼氬崱浣忓師鐢熷鍏ュ櫒鐨勮秴闄愬浘鐗囷紝鍚屾椂淇濈暀鍏朵綑鍘熷璁捐缁撴瀯銆傝繖姣旂涓夋柟閲嶆柊缁樺埗鍏ㄩ儴鍥惧眰鏇存帴杩?Sketch 鍘熸晥鏋溿€?/p>
+      <a href="https://www.figma.com/files/" target="_blank" rel="noreferrer">鎵撳紑 Figma 鏂囦欢椤?鈫?/a>
+    </section>
+  </main>
+  <footer class="shell">SketchShift 路 Local native-import preparation</footer>
+  <script src="./jszip.min.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
+
